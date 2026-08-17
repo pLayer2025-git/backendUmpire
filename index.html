@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cricket Edge Recorder</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Overlay -->
+    <div class="background-overlay"></div>
+
+    <main class="app">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div class="brand">
+                <div class="brand-icon">🏏</div>
+
+                <div>
+                    <h1>CRICKET EDGE</h1>
+                    <p>10-Second Recording System</p>
+                </div>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                SYSTEM READY
+            </div>
+
+        </header>
+
+
+        <!-- Main Content -->
+        <section class="recorder-card">
+
+            <!-- Title -->
+            <div class="recorder-header">
+
+                <div>
+                    <span class="section-label">VIDEO ANALYSIS</span>
+                    <h2>Impact Recorder</h2>
+                    <p>
+                        Capture a precise 10-second video window
+                        for cricket edge analysis.
+                    </p>
+                </div>
+
+                <div class="record-duration">
+                    <span>RECORDING</span>
+                    <strong>10 SEC</strong>
+                </div>
+
+            </div>
+
+
+            <!-- Camera Section -->
+            <div class="camera-container">
+
+                <video
+                    id="preview"
+                    autoplay
+                    playsinline
+                    muted>
+                </video>
+
+                <canvas
+                    id="overlayCanvas"
+                    class="hidden">
+                </canvas>
+
+
+                <!-- Camera Overlay -->
+                <div class="camera-overlay">
+
+                    <div class="corner top-left"></div>
+                    <div class="corner top-right"></div>
+                    <div class="corner bottom-left"></div>
+                    <div class="corner bottom-right"></div>
+
+                    <div class="camera-info">
+                        <span class="live-dot"></span>
+                        CAMERA LIVE
+                    </div>
+
+                    <div class="recording-time">
+                        <span id="countdown">10</span>
+                        <small>SEC</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Recording Controls -->
+            <div class="controls">
+
+                <button
+                    id="startBtn"
+                    class="record-button">
+
+                    <span class="record-icon"></span>
+
+                    <span>
+                        START RECORDING
+                    </span>
+
+                </button>
+
+            </div>
+
+
+            <!-- Status -->
+            <div class="status-panel">
+
+                <div class="status-icon">
+                    ●
+                </div>
+
+                <div class="status-content">
+
+                    <span class="status-title">
+                        RECORDING STATUS
+                    </span>
+
+                    <p id="status">
+                        Tap start to begin.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Information Cards -->
+            <div class="info-grid">
+
+                <div class="info-card">
+
+                    <span class="info-label">
+                        DURATION
+                    </span>
+
+                    <strong>
+                        10s
+                    </strong>
+
+                    <small>
+                        Capture window
+                    </small>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <span class="info-label">
+                        CAMERA
+                    </span>
+
+                    <strong>
+                        LIVE
+                    </strong>
+
+                    <small>
+                        Video preview
+                    </small>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <span class="info-label">
+                        ANALYSIS
+                    </span>
+
+                    <strong>
+                        READY
+                    </strong>
+
+                    <small>
+                        Edge detection
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <span>
+                Cricket Edge Detection System
+            </span>
+
+            <span>
+                Precision Video Capture
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+```
